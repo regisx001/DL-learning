@@ -45,4 +45,4 @@ def predict(x):
     return (w*x) + b
 
 
-print(f"Predict 10={predict(10)}")
+print(f"Predict 10={predict(100)}")
